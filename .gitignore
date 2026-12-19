@@ -8,3 +8,12 @@
 Thumbs.db
 .DS_Store
 
+
+# SolidWorks files
+~$*
+*.sldprt.bak
+*.sldasm.bak
+*.slddrw.bak
+*.sld*.bak
+sldworks_suites.log
+.sw_*
