@@ -1,0 +1,10 @@
+#solidworks temporary files
+~$*
+*.~*
+*.bak
+*.swp
+
+#windows and mac crash files
+Thumbs.db
+.DS_Store
+
